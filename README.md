@@ -40,3 +40,5 @@
 - 3D프린터운용기능사 실기 튜토리얼 섹션(#craftsman): 공개문제 기준 과제1 모델링·과제2 프린팅 단계 안내
 - 웹 베타 안내 섹션(#web-beta): makercad.co.kr, 비밀번호는 makercad@naver.com 메일 요청
 - 다국어: 한국어(/), 영어(/en/), 중국어(/zh/), 스페인어(/es/), 일본어(/ja/) — 상단 언어 선택 바. 한국어 index.html을 고친 뒤에는 각 언어 폴더의 index.html도 함께 다시 만들어야 합니다.
+- 작품 갤러리(#gallery): assets/gallery/*.jpg 9종. 요금 섹션 → "메이커캐드는 무료입니다"(라이선스·구독료 없음, id="pricing" 유지) (2026-12)
+- 유튜브 영상 섹션(#video): https://youtu.be/jFqKGxfr6do 임베드, 상단 바·바닥글에 YouTube 링크 (2026-12)
